@@ -55,3 +55,11 @@ restate in your own words what you think my goals are and what the problem i'm t
 
 
 ---------
+
+it’s kind of a cheat code to sprinkle in “empirical(ly)” into your prompts
+
+• be empirical
+• prove empirically
+
+-----------
+
